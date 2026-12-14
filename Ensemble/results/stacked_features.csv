@@ -1,0 +1,10 @@
+Feature,Is_ML_Prediction
+btc_above_ma_90d,False
+lag_30_Transaction Count,False
+ADA_x_Gasoline,False
+derived_roc_7d_ADA,False
+lag_7_Transaction Count,False
+lag_7_Unique BTC Addresses,False
+total_word_count_all_articles,False
+tech_BTC_MA_90,False
+lag_7_DOGE,False
